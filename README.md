@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  I build polished mobile and frontend experiences with a strong eye for product design,
-  thoughtful interactions, and maintainable code.
+  Mobile and frontend developer focused on polished interfaces, dependable offline experiences,
+  and code that stays easy to evolve.
 </p>
 
 <p align="center">
@@ -17,22 +17,36 @@
 
 ## About me
 
-I’m Fares, a frontend and mobile developer focused on turning product ideas into clear,
-responsive, and enjoyable experiences. I work across Flutter for cross-platform products,
-Jetpack Compose for native Android applications, and React for modern web interfaces.
+I’m Fares. I turn product ideas and design references into responsive, production-minded
+mobile and web experiences. I use Flutter for cross-platform products, Jetpack Compose for
+native Android, and React for the web.
 
-- Building reusable interfaces and scalable design systems
-- Comfortable with local-first data, REST APIs, and reactive state
-- Interested in thoughtful motion, accessibility, and performance
-- Always refining the small details that make software feel finished
+My public work currently highlights Android applications with offline-first data, background
+work, API integration, localization, adaptive layouts, and careful loading and error states.
 
-## Selected work
+## Featured work
+
+### [Atmos](https://github.com/1FaReS/Atmos)
+
+An offline-first weather app with live Open-Meteo forecasts, saved cities, background updates,
+weather notifications, responsive phone and tablet layouts, and English, French, and Arabic
+localization.
+
+<p align="center">
+  <a href="https://github.com/1FaReS/Atmos">
+    <img src="https://raw.githubusercontent.com/1FaReS/Atmos/main/docs/screenshots/02-home.png" alt="Atmos home forecast" width="31%" />
+    <img src="https://raw.githubusercontent.com/1FaReS/Atmos/main/docs/screenshots/03-forecast.png" alt="Atmos detailed forecast" width="31%" />
+    <img src="https://raw.githubusercontent.com/1FaReS/Atmos/main/docs/screenshots/04-settings.png" alt="Atmos settings" width="31%" />
+  </a>
+</p>
+
+`Kotlin` `Jetpack Compose` `Room` `Hilt` `WorkManager` `Open-Meteo`
 
 ### [Task Manager](https://github.com/1FaReS/Todo-App)
 
-An offline-first Android task manager inspired by a Figma Community concept and developed
-into a complete working product. It includes task and project management, progress tracking,
-due-time reminders, persistent settings, dark mode, and Android backup support.
+A complete Android task manager with projects, progress tracking, reminders, persistent
+settings, dark mode, and Android backup support. The app began with a community design
+reference and was developed into a working offline-first product.
 
 <p align="center">
   <a href="https://github.com/1FaReS/Todo-App">
@@ -46,29 +60,31 @@ due-time reminders, persistent settings, dark mode, and Android backup support.
 
 ### [Employee Directory](https://github.com/1FaReS/EmployeeApp)
 
-A production-minded employee directory with offline caching, search, favorites, profile
-details, background synchronization, and resilient loading and error states. Room remains
-the single source of truth while Retrofit and WorkManager handle remote synchronization.
+An employee directory with offline caching, search, favorites, profile details, background
+synchronization, and resilient UI states. Room acts as the local source of truth while Retrofit
+and WorkManager coordinate remote data.
 
 `Kotlin` `Jetpack Compose` `Room` `Retrofit` `WorkManager` `Clean Architecture`
 
 ## Toolkit
 
-| Area | Technologies |
+| Focus | Technologies |
 | --- | --- |
-| Cross-platform | Flutter, Dart |
+| Cross-platform mobile | Flutter, Dart |
 | Native Android | Kotlin, Jetpack Compose, Material 3 |
 | Web frontend | React, JavaScript, HTML, CSS |
 | Data and networking | Room, Retrofit, REST APIs, DataStore |
 | Architecture | MVVM, Clean Architecture, reactive state |
-| Workflow | Git, GitHub, Figma, Android Studio |
+| Product workflow | Figma, Git, GitHub, Android Studio |
 
-## What I value
+## How I build
 
-Good software should feel obvious to use and calm under pressure. I care about clear visual
-hierarchy, useful empty and error states, offline resilience, sensible architecture, and
-code that remains easy to change as the product grows.
+- Start with the user flow and visual hierarchy
+- Design for loading, empty, offline, and error states from the beginning
+- Keep state and data flow predictable
+- Treat accessibility, localization, and responsive layouts as product requirements
+- Refine the small interactions that make software feel finished
 
 <p align="center">
-  <a href="https://github.com/1FaReS?tab=repositories">Explore my repositories</a>
+  <a href="https://github.com/1FaReS?tab=repositories"><strong>Explore all repositories →</strong></a>
 </p>
