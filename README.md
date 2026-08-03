@@ -24,7 +24,23 @@ native Android, and React for the web.
 My public work currently highlights Android applications with offline-first data, background
 work, API integration, localization, adaptive layouts, and careful loading and error states.
 
-## Featured work
+## Public apps
+
+### [BikeShop](https://github.com/1FaReS/BikeShop)
+
+A complete bike shopping experience built from a Figma Community concept. It includes product
+discovery, favorites, cart quantity controls, promo pricing, checkout validation, order
+confirmation, and persistent in-session order history in an adaptive Compose interface.
+
+<p align="center">
+  <a href="https://github.com/1FaReS/BikeShop">
+    <img src="https://raw.githubusercontent.com/1FaReS/BikeShop/main/docs/screenshots/home.png" alt="BikeShop product catalog" width="31%" />
+    <img src="https://raw.githubusercontent.com/1FaReS/BikeShop/main/docs/screenshots/product.png" alt="BikeShop product details" width="31%" />
+    <img src="https://raw.githubusercontent.com/1FaReS/BikeShop/main/docs/screenshots/cart.png" alt="BikeShop shopping cart" width="31%" />
+  </a>
+</p>
+
+`Kotlin` `Jetpack Compose` `Material 3` `StateFlow` `Adaptive UI`
 
 ### [Atmos](https://github.com/1FaReS/Atmos)
 
