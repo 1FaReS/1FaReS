@@ -28,6 +28,37 @@ Jetpack Compose for native Android applications, and React for modern web interf
 
 ## Selected work
 
+### [Stockly](https://stocklydz.com)
+
+Stockly is a multilingual inventory and operations platform I built for Algerian SMEs,
+retailers, wholesalers, and e-commerce teams. Its purpose is to replace scattered
+spreadsheets and disconnected tools with one calm workspace for stock, sales, and the
+daily decisions that keep a business moving.
+
+**What it helps teams do**
+
+- Track products, stock health, reorder needs, and barcode-based checkouts in real time
+- Manage sales, orders, invoices, expenses, clients, suppliers, and shipments in one place
+- Understand bestsellers, stock value, sales trends, and operational performance with analytics
+- Work across branches and teams with role-based access, multilingual English/French/Arabic UI,
+  e-commerce and carrier connections, offline-capable desktop workflows, and STOK—the built-in
+  AI assistant for routine operational guidance
+
+<p align="center">
+  <a href="https://stocklydz.com">
+    <img src="./assets/projects/stockly-landing.png" alt="Stockly public product landing page" width="49%" />
+    <img src="./assets/projects/stockly-mobility.png" alt="Stockly cloud and mobile dashboard experience" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://stocklydz.com">
+    <img src="./assets/projects/stockly-dashboard.webp" alt="Stockly dashboard on tablet" width="72%" />
+  </a>
+</p>
+
+`React` `TypeScript` `Node.js` `MongoDB` `Tauri` `i18n` `AI-assisted operations`
+
 ### [Task Manager](https://github.com/1FaReS/Todo-App)
 
 An offline-first Android task manager inspired by a Figma Community concept and developed
