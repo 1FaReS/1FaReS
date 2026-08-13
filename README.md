@@ -35,6 +35,8 @@ retailers, wholesalers, and e-commerce teams. Its purpose is to replace scattere
 spreadsheets and disconnected tools with one calm workspace for stock, sales, and the
 daily decisions that keep a business moving.
 
+**Explore the live product → [stocklydz.com](https://stocklydz.com)**
+
 **What it helps teams do**
 
 - Track products, stock health, reorder needs, and barcode-based checkouts in real time
@@ -43,19 +45,6 @@ daily decisions that keep a business moving.
 - Work across branches and teams with role-based access, multilingual English/French/Arabic UI,
   e-commerce and carrier connections, offline-capable desktop workflows, and STOK—the built-in
   AI assistant for routine operational guidance
-
-<p align="center">
-  <a href="https://stocklydz.com">
-    <img src="./assets/projects/stockly-landing.png" alt="Stockly public product landing page" width="49%" />
-    <img src="./assets/projects/stockly-mobility.png" alt="Stockly cloud and mobile dashboard experience" width="49%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://stocklydz.com">
-    <img src="./assets/projects/stockly-dashboard.webp" alt="Stockly dashboard on tablet" width="72%" />
-  </a>
-</p>
 
 `React` `TypeScript` `Node.js` `MongoDB` `Tauri` `i18n` `AI-assisted operations`
 
