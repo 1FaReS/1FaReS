@@ -1,105 +1,123 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Fares — Flutter, Jetpack Compose, and React developer" width="100%" />
+  <img src="./assets/header.svg" alt="Fares Mohamed, Mobile Software Engineer focused on Kotlin, Jetpack Compose, and Flutter" width="100%" />
+</p>
+
+<h1 align="center">Fares Mohamed</h1>
+
+<p align="center">
+  <strong>Mobile Software Engineer</strong><br />
+  Engineering product-quality mobile experiences with Kotlin, Jetpack Compose, and Flutter.
 </p>
 
 <p align="center">
-  I build polished mobile and frontend experiences with a strong eye for product design,
-  thoughtful interactions, and maintainable code.
+  <a href="https://www.linkedin.com/in/mohaxfares/">LinkedIn</a>
+  ·
+  <a href="mailto:zergotmohamedfares@gmail.com">Email</a>
+  ·
+  <a href="https://stocklydz.com">Stockly</a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="./assets/skills/kotlin.svg" alt="Kotlin" height="48" />
+  <img src="./assets/skills/jetpack-compose.svg" alt="Jetpack Compose" height="48" />
+  <img src="./assets/skills/android.svg" alt="Android" height="48" />
+  <img src="./assets/skills/flutter.svg" alt="Flutter" height="48" />
+  <img src="./assets/skills/dart.svg" alt="Dart" height="48" />
 </p>
 
-## About me
+## 01 / ABOUT.kt
 
-I’m Fares, a frontend and mobile developer focused on turning product ideas into clear,
-responsive, and enjoyable experiences. I work across Flutter for cross-platform products,
-Jetpack Compose for native Android applications, and React for modern web interfaces.
+I engineer production-minded mobile products where clean architecture, resilient state,
+and polished interface design work as one system.
 
-- Building reusable interfaces and scalable design systems
-- Comfortable with local-first data, REST APIs, and reactive state
-- Interested in thoughtful motion, accessibility, and performance
-- Always refining the small details that make software feel finished
+- Native Android development with Kotlin and Jetpack Compose
+- Cross-platform product development with Flutter and Dart
+- Offline-first data, background work, REST APIs, and reactive state
+- Product decisions grounded in accessibility, performance, and real-world use
 
-## Selected work
+    class Fares : MobileDeveloper() {
+        val stack = listOf(
+            "Kotlin",
+            "Jetpack Compose",
+            "Flutter"
+        )
 
-### [Stockly](https://stocklydz.com)
+        fun build(): Product =
+            cleanArchitecture +
+            polishedUI +
+            realWorldSolutions
+    }
 
-Stockly is a multilingual inventory and operations platform I built for Algerian SMEs,
-retailers, wholesalers, and e-commerce teams. Its purpose is to replace scattered
-spreadsheets and disconnected tools with one calm workspace for stock, sales, and the
-daily decisions that keep a business moving.
+## 02 / SELECTED_WORK.kt
 
-**What it helps teams do**
+### [Atmos](https://github.com/1FaReS/Atmos) · Native Android weather
 
-- Track products, stock health, reorder needs, and barcode-based checkouts in real time
-- Manage sales, orders, invoices, expenses, clients, suppliers, and shipments in one place
-- Understand bestsellers, stock value, sales trends, and operational performance with analytics
-- Work across branches and teams with role-based access, multilingual English/French/Arabic UI,
-  e-commerce and carrier connections, offline-capable desktop workflows, and STOK—the built-in
-  AI assistant for routine operational guidance
+A production-minded weather experience with live forecasts, offline resilience, saved
+places, background updates, multilingual support, and adaptive phone, tablet, and
+foldable layouts.
+
+**Stack:** Kotlin · Jetpack Compose · MVVM · StateFlow · Room · Retrofit · Hilt · WorkManager
+
+### [Orbit](https://github.com/1FaReS/Orbit) · Offline-first productivity
+
+A personal command center that turns the day into an interactive timeline for planning,
+focus, routines, reminders, weekly analytics, and reflection.
+
+**Stack:** Kotlin · Jetpack Compose · StateFlow · Room · DataStore · Hilt · WorkManager
+
+### [Bike Shop](https://github.com/1FaReS/BikeShop) · Compose commerce flow
+
+A functional shopping experience developed from a Figma community concept into a
+connected, state-driven product flow with catalog, favorites, cart, and checkout.
+
+**Stack:** Kotlin · Jetpack Compose · Material 3 · ViewModel · Navigation
+
+## FOUNDER_CASE_STUDY.ts
+
+### [Stockly](https://stocklydz.com) · Co-Founder · Algerian SaaS
+
+Stockly brings inventory, sales, stores, teams, and day-to-day business operations into
+one multilingual workspace for Algerian SMEs, retailers, wholesalers, and e-commerce
+teams. The project received Algeria's **Label Projet Innovant** recognition.
 
 <p align="center">
   <a href="https://stocklydz.com">
-    <img src="./assets/projects/stockly-landing.png" alt="Stockly public product landing page" width="49%" />
-    <img src="./assets/projects/stockly-mobility.png" alt="Stockly cloud and mobile dashboard experience" width="49%" />
+    <img src="./assets/projects/stockly-landing.png" alt="Stockly inventory management website landing page" width="100%" />
   </a>
 </p>
 
-<p align="center">
-  <a href="https://stocklydz.com">
-    <img src="./assets/projects/stockly-dashboard.webp" alt="Stockly dashboard on tablet" width="72%" />
-  </a>
-</p>
+**Stack:** React · TypeScript · Node.js · MongoDB · Tauri · i18n
 
-`React` `TypeScript` `Node.js` `MongoDB` `Tauri` `i18n` `AI-assisted operations`
+## 03 / CAPABILITIES
 
-### [Task Manager](https://github.com/1FaReS/Todo-App)
+- **Mobile** — Kotlin, Jetpack Compose, Android, Flutter, Dart, Material 3
+- **Architecture** — MVVM, ViewModel, StateFlow, Coroutines, Clean Architecture
+- **Data and APIs** — Room, Retrofit, REST APIs, DataStore, WorkManager
+- **Product and web** — React, TypeScript, Node.js, Express, MongoDB, Git and GitHub
 
-An offline-first Android task manager inspired by a Figma Community concept and developed
-into a complete working product. It includes task and project management, progress tracking,
-due-time reminders, persistent settings, dark mode, and Android backup support.
+## 04 / OPEN_SOURCE
 
-<p align="center">
-  <a href="https://github.com/1FaReS/Todo-App">
-    <img src="https://raw.githubusercontent.com/1FaReS/Todo-App/main/docs/screenshots/dashboard.png" alt="Task Manager dashboard" width="31%" />
-    <img src="https://raw.githubusercontent.com/1FaReS/Todo-App/main/docs/screenshots/today.png" alt="Task Manager daily tasks" width="31%" />
-    <img src="https://raw.githubusercontent.com/1FaReS/Todo-App/main/docs/screenshots/onboarding.png" alt="Task Manager onboarding" width="31%" />
-  </a>
-</p>
+- [EmployeeApp](https://github.com/1FaReS/EmployeeApp) — Offline-cached employee directory with search, favorites, Room, Retrofit, and WorkManager
+- [Todo-App](https://github.com/1FaReS/Todo-App) — Offline-first Android task manager with progress tracking, reminders, dark mode, and backup support
+- [All public repositories](https://github.com/1FaReS?tab=repositories) — More experiments, product builds, and source code
 
-`Kotlin` `Jetpack Compose` `Room` `WorkManager` `Hilt` `Material 3`
+## 05 / EXPERIENCE
 
-### [Employee Directory](https://github.com/1FaReS/EmployeeApp)
+**Co-Founder · [Stockly](https://stocklydz.com)**<br />
+Building an Algerian inventory and operations platform for real business workflows—from
+product decisions to implementation.
 
-A production-minded employee directory with offline caching, search, favorites, profile
-details, background synchronization, and resilient loading and error states. Room remains
-the single source of truth while Retrofit and WorkManager handle remote synchronization.
+**Internship · AI UNIVERS**<br />
+Completed a software development internship at AI UNIVERS.
 
-`Kotlin` `Jetpack Compose` `Room` `Retrofit` `WorkManager` `Clean Architecture`
+## CONTACT.ts
 
-## Toolkit
+I am open to conversations about Android, Flutter, and product-focused mobile development.
 
-| Area | Technologies |
-| --- | --- |
-| Cross-platform | Flutter, Dart |
-| Native Android | Kotlin, Jetpack Compose, Material 3 |
-| Web frontend | React, JavaScript, HTML, CSS |
-| Data and networking | Room, Retrofit, REST APIs, DataStore |
-| Architecture | MVVM, Clean Architecture, reactive state |
-| Workflow | Git, GitHub, Figma, Android Studio |
-
-## What I value
-
-Good software should feel obvious to use and calm under pressure. I care about clear visual
-hierarchy, useful empty and error states, offline resilience, sensible architecture, and
-code that remains easy to change as the product grows.
+- [Email me](mailto:zergotmohamedfares@gmail.com)
+- [Connect on LinkedIn](https://www.linkedin.com/in/mohaxfares/)
+- [Explore my repositories](https://github.com/1FaReS?tab=repositories)
 
 <p align="center">
-  <a href="https://github.com/1FaReS?tab=repositories">Explore my repositories</a>
+  <code>main · build verified · Kotlin · UTF-8 · Algeria</code>
 </p>

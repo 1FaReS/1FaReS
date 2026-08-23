@@ -1,32 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
-  <title id="title">Fares developer portfolio</title>
-  <desc id="description">Flutter, Jetpack Compose, and React developer</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title description">
+  <title id="title">Fares Mohamed — Mobile Software Engineer</title>
+  <desc id="description">A dark IDE-style profile banner highlighting Kotlin, Jetpack Compose, and Flutter</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#11101a"/>
-      <stop offset="0.55" stop-color="#19152c"/>
-      <stop offset="1" stop-color="#101820"/>
+      <stop offset="0" stop-color="#070A0F"/>
+      <stop offset="1" stop-color="#090D13"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7c3aed"/>
-      <stop offset="0.55" stop-color="#a855f7"/>
-      <stop offset="1" stop-color="#22d3ee"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.32"/>
-      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    <radialGradient id="glow" cx="82%" cy="38%" r="58%">
+      <stop offset="0" stop-color="#3E8CFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#3E8CFF" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
-      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.025"/>
     </pattern>
   </defs>
-  <rect width="1200" height="340" rx="26" fill="url(#background)"/>
-  <rect width="1200" height="340" rx="26" fill="url(#grid)"/>
-  <circle cx="980" cy="72" r="235" fill="url(#glow)"/>
-  <circle cx="1086" cy="248" r="128" fill="none" stroke="#22d3ee" stroke-opacity="0.16" stroke-width="2"/>
-  <circle cx="1086" cy="248" r="92" fill="none" stroke="#a855f7" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="72" y="70" width="58" height="8" rx="4" fill="url(#accent)"/>
-  <text x="72" y="172" fill="#ffffff" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="78" font-weight="750" letter-spacing="-2">Hi, I’m Fares.</text>
-  <text x="76" y="226" fill="#c8c4d8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="27" font-weight="450">Frontend &amp; mobile developer</text>
-  <text x="76" y="278" fill="url(#accent)" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="650" letter-spacing="1.2">FLUTTER  ·  JETPACK COMPOSE  ·  REACT</text>
+
+  <rect width="1200" height="400" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="400" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="400" rx="18" fill="url(#glow)"/>
+
+  <rect x="24" y="24" width="1152" height="352" rx="14" fill="#0D1219" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <path d="M24 70H1176" stroke="#FFFFFF" stroke-opacity="0.1"/>
+
+  <circle cx="48" cy="47" r="5" fill="#FF5F57"/>
+  <circle cx="66" cy="47" r="5" fill="#FEBC2E"/>
+  <circle cx="84" cy="47" r="5" fill="#28C840"/>
+
+  <rect x="108" y="32" width="142" height="38" rx="8" fill="#111821" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <path d="M108 69H250" stroke="#3E8CFF" stroke-width="2"/>
+  <text x="128" y="56" fill="#C3CCD8" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14">fares.kt</text>
+  <text x="274" y="55" fill="#8490A0" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13">portfolio / src / developers</text>
+  <text x="1098" y="55" fill="#86B7FF" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13">main</text>
+
+  <rect x="62" y="100" width="66" height="66" rx="12" fill="#111821" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <text x="84" y="147" fill="#F3F6FA" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="750">F</text>
+  <circle cx="119" cy="109" r="6" fill="#3E8CFF"/>
+
+  <text x="62" y="226" fill="#F3F6FA" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" letter-spacing="-2">Fares Mohamed</text>
+  <text x="64" y="266" fill="#C3CCD8" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500">Mobile Software Engineer</text>
+  <text x="64" y="306" fill="#86B7FF" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="18" font-weight="600">Kotlin · Jetpack Compose · Flutter</text>
+  <text x="64" y="334" fill="#8490A0" font-family="Arial, Helvetica, sans-serif" font-size="16">Production-minded mobile products. Clean architecture. Polished UI.</text>
+
+  <rect x="708" y="96" width="420" height="230" rx="11" fill="#0B1017" stroke="#FFFFFF" stroke-opacity="0.11"/>
+  <rect x="708" y="96" width="420" height="34" rx="11" fill="#111821"/>
+  <path d="M708 130H1128" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="728" y="118" fill="#8490A0" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="12">fares.kt — mobile</text>
+
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14">
+    <g fill="#677487" text-anchor="end">
+      <text x="738" y="156">1</text>
+      <text x="738" y="180">2</text>
+      <text x="738" y="204">3</text>
+      <text x="738" y="228">4</text>
+      <text x="738" y="252">5</text>
+      <text x="738" y="276">6</text>
+      <text x="738" y="300">7</text>
+      <text x="738" y="324">8</text>
+    </g>
+    <text x="758" y="156" fill="#C792EA">class</text>
+    <text x="806" y="156" fill="#F3F6FA">Fares</text>
+    <text x="852" y="156" fill="#C792EA">:</text>
+    <text x="868" y="156" fill="#82AAFF">MobileDeveloper</text>
+    <text x="998" y="156" fill="#F3F6FA">() {</text>
+
+    <text x="776" y="180" fill="#C792EA">val</text>
+    <text x="810" y="180" fill="#F3F6FA">stack</text>
+    <text x="858" y="180" fill="#82AAFF">= listOf(</text>
+
+    <text x="794" y="204" fill="#C3E88D">"Kotlin",</text>
+    <text x="794" y="228" fill="#C3E88D">"Jetpack Compose",</text>
+    <text x="794" y="252" fill="#C3E88D">"Flutter"</text>
+
+    <text x="776" y="276" fill="#F3F6FA">)</text>
+    <text x="776" y="300" fill="#C792EA">fun</text>
+    <text x="810" y="300" fill="#F3F6FA">build()</text>
+    <text x="872" y="300" fill="#82AAFF">= productQuality</text>
+    <text x="758" y="324" fill="#F3F6FA">}</text>
+  </g>
+
+  <rect x="24" y="352" width="1152" height="24" fill="#090D13"/>
+  <rect x="24" y="352" width="1152" height="2" fill="#3E8CFF"/>
+  <text x="44" y="370" fill="#86B7FF" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11">main</text>
+  <text x="92" y="370" fill="#8490A0" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11">build verified</text>
+  <text x="1030" y="370" fill="#8490A0" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="11">UTF-8 · Algeria</text>
 </svg>
