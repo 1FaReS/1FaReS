@@ -35,18 +35,20 @@ and polished interface design work as one system.
 - Offline-first data, background work, REST APIs, and reactive state
 - Product decisions grounded in accessibility, performance, and real-world use
 
-    class Fares : MobileDeveloper() {
-        val stack = listOf(
-            "Kotlin",
-            "Jetpack Compose",
-            "Flutter"
-        )
+```kotlin
+class Fares : MobileDeveloper() {
+    val stack = listOf(
+        "Kotlin",
+        "Jetpack Compose",
+        "Flutter"
+    )
 
-        fun build(): Product =
-            cleanArchitecture +
-            polishedUI +
-            realWorldSolutions
-    }
+    fun build(): Product =
+        cleanArchitecture +
+        polishedUI +
+        realWorldSolutions
+}
+```
 
 ## 02 / SELECTED_WORK.kt
 
